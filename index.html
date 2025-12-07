@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Whisk Automator</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #020617;
+            color: #e2e8f0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .gradient-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .gradient-orb-1 {
+            position: absolute;
+            top: -10%;
+            left: -10%;
+            width: 40%;
+            height: 40%;
+            border-radius: 50%;
+            background: rgba(99, 102, 241, 0.2);
+            filter: blur(120px);
+        }
+
+        .gradient-orb-2 {
+            position: absolute;
+            bottom: -10%;
+            right: -10%;
+            width: 40%;
+            height: 40%;
+            border-radius: 50%;
+            background: rgba(168, 85, 247, 0.2);
+            filter: blur(120px);
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 2rem 0;
+            margin-bottom: 3rem;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+        }
+
+        .logo svg {
+            width: 24px;
+            height: 24px;
+            color: white;
+        }
+
+        .brand h1 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .brand p {
+            font-size: 0.75rem;
+            color: #94a3b8;
+        }
+
+        .content {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #ffffff, #cbd5e1, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .last-updated {
+            color: #94a3b8;
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: #f1f5f9;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #cbd5e1;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: #cbd5e1;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        strong {
+            color: #f1f5f9;
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background: rgba(99, 102, 241, 0.1);
+            border-left: 3px solid #6366f1;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .contact-info {
+            background: rgba(168, 85, 247, 0.1);
+            border: 1px solid rgba(168, 85, 247, 0.2);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-top: 2rem;
+        }
+
+        .contact-info a {
+            color: #a855f7;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            color: #475569;
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .content {
+                padding: 2rem 1.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            h3 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Background Gradients -->
+    <div class="gradient-bg">
+        <div class="gradient-orb-1"></div>
+        <div class="gradient-orb-2"></div>
+    </div>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+            </div>
+            <div class="brand">
+                <h1>Whisk Automator</h1>
+                <p>Privacy Policy</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="content">
+            <h2>Privacy Policy</h2>
+            <p class="last-updated"><strong>Last Updated:</strong> December 7, 2025</p>
+
+            <p>
+                Whisk Automator ("we", "our", or "the extension") is committed to protecting your privacy. This Privacy
+                Policy explains how our Chrome extension handles your data when you use our bulk prompt automation tool
+                for Google Whisk.
+            </p>
+
+            <div class="highlight-box">
+                <strong>TL;DR:</strong> Whisk Automator operates entirely locally in your browser. We do not collect,
+                store, transmit, or have access to any of your personal data, prompts, or generated images.
+            </div>
+
+            <h3>1. Information We Do NOT Collect</h3>
+            <p>Whisk Automator does not collect, store, or transmit any of the following:</p>
+            <ul>
+                <li>Personal information (name, email, address, etc.)</li>
+                <li>Your prompts or text inputs</li>
+                <li>Generated images or creative outputs</li>
+                <li>Browsing history or website usage data</li>
+                <li>Cookies or tracking identifiers</li>
+                <li>Analytics or usage statistics</li>
+                <li>Any data that can identify you personally</li>
+            </ul>
+
+            <h3>2. How the Extension Works</h3>
+            <p>Whisk Automator is a client-side tool that operates entirely within your browser:</p>
+            <ul>
+                <li><strong>Local Processing:</strong> All automation and queue management happens locally on your
+                    device</li>
+                <li><strong>Direct Communication:</strong> The extension interacts directly with Google Whisk through
+                    your browser</li>
+                <li><strong>No External Servers:</strong> We do not operate any servers that collect or process your
+                    data</li>
+                <li><strong>Local Storage Only:</strong> Any settings or preferences are stored locally in your browser
+                    using Chrome's storage API</li>
+            </ul>
+
+            <h3>3. Permissions Explained</h3>
+            <p>The extension requires certain permissions to function. Here's what each permission is used for:</p>
+            <ul>
+                <li><strong>Active Tab:</strong> To interact with the Google Whisk website and automate prompt
+                    insertion</li>
+                <li><strong>Storage:</strong> To save your settings and queue preferences locally in your browser</li>
+                <li><strong>Downloads:</strong> To automatically save generated images to your local drive (if you
+                    enable this feature)</li>
+            </ul>
+            <p><strong>Important:</strong> These permissions allow the extension to function but do NOT grant us access
+                to your data.</p>
+
+            <h3>4. Third-Party Services</h3>
+            <p>
+                Whisk Automator automates interactions with Google Whisk. When you use the extension, you are subject to
+                Google's own privacy policies and terms of service. We recommend reviewing:
+            </p>
+            <ul>
+                <li>Google's Privacy Policy</li>
+                <li>Google Whisk Terms of Service</li>
+            </ul>
+            <p>We have no control over and assume no responsibility for Google's data practices.</p>
+
+            <h3>5. Data Security</h3>
+            <p>
+                Since Whisk Automator does not collect or transmit your data, there is minimal security risk associated
+                with using the extension. All operations occur locally in your browser, which provides:
+            </p>
+            <ul>
+                <li>Complete data isolation</li>
+                <li>No exposure to external servers or databases</li>
+                <li>Protection through Chrome's built-in security features</li>
+            </ul>
+
+            <h3>6. Children's Privacy</h3>
+            <p>
+                Whisk Automator does not knowingly collect any information from children. The extension is a
+                productivity tool and does not target or market to children under 13 years of age.
+            </p>
+
+            <h3>7. Changes to This Privacy Policy</h3>
+            <p>
+                We may update this Privacy Policy from time to time to reflect changes in the extension's functionality
+                or legal requirements. Any changes will be posted on this page with an updated "Last Updated" date. We
+                encourage you to review this Privacy Policy periodically.
+            </p>
+
+            <h3>8. Open Source & Transparency</h3>
+            <p>
+                Whisk Automator is committed to transparency. You can review the extension's source code to verify that
+                we do not collect or transmit your data. We believe in building trust through openness.
+            </p>
+
+            <h3>9. Your Rights</h3>
+            <p>Since we do not collect your data, there is no personal information for us to:</p>
+            <ul>
+                <li>Access or retrieve</li>
+                <li>Correct or update</li>
+                <li>Delete or remove</li>
+                <li>Export or transfer</li>
+            </ul>
+            <p>Your data remains entirely under your control at all times.</p>
+
+            <h3>10. Contact Us</h3>
+            <div class="contact-info">
+                <p>If you have any questions, concerns, or suggestions about this Privacy Policy or the extension,
+                    please contact us:</p>
+                <p>
+                    <strong>GitHub:</strong> <a href="https://github.com/shariaralphabyte/whisk-privacy-policy"
+                        target="_blank">github.com/shariaralphabytetech/whisk-automator</a><br>
+                    <strong>Email:</strong> <a href="contact.shariar.cse@gmail.com
+">contact.shariar.cse@gmail.com
+</a>
+                </p>
+            </div>
+
+            <h3>11. Consent</h3>
+            <p>
+                By using Whisk Automator, you acknowledge that you have read and understood this Privacy Policy. Since
+                the extension does not collect your data, no additional consent is required beyond your acceptance of
+                these terms.
+            </p>
+        </div>
+
+        <footer>
+            &copy; 2025 Whisk Automator. All rights reserved.
+        </footer>
+    </div>
+</body>
+
+</html>
